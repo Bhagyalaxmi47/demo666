@@ -1,2 +1,2 @@
 lab:lab git 
-status:draft
+status:ready
